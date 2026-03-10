@@ -28,7 +28,7 @@ A personal portfolio website to showcase my **skills, projects, resume, and cont
 
 🖼️ **Screenshot**
 
-![Portfolio Screenshot](screenshots/portfolio.png)
+![Portfolio Screenshot](screenshots/Portfolio.png)
 
 ---
 
@@ -43,7 +43,7 @@ A responsive and visually appealing **Landing Page** created using HTML, CSS and
 
 🖼️ **Screenshot**
 
-![Landing Page Screenshot](screenshots/Landingpage.png)
+![Landing Page Screenshot](screenshots/LandingPage.png)
 
 ---
 
@@ -60,7 +60,7 @@ A basic **Calculator Web App** that performs arithmetic operations.
 
 🖼️ **Screenshot**
 
-![Calculator Screenshot](screenshots/calculator.png)
+![Calculator Screenshot](screenshots/Calculator.png)
 
 ---
 
