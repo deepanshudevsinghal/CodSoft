@@ -1,0 +1,199 @@
+body{
+font-family: 'Poppins', sans-serif;
+background:#0f172a;
+color:white;
+}
+
+/* Navbar */
+
+.navbar{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+background:rgba(0,0,0,0.8);
+z-index:1000;
+}
+
+/* container full width */
+
+.nav-container{
+display:flex;
+align-items:center;
+width:100%;
+padding:15px 40px;
+}
+
+/* logo */
+
+.logo{
+color:white;
+font-size:28px;
+font-weight:bold;
+}
+
+/* menu right push */
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:30px;
+margin-left:auto;   /* ye line menu ko right le jayegi */
+}
+
+/* links */
+
+.nav-links a{
+color:white;
+text-decoration:none;
+font-size:18px;
+position:relative;
+transition:0.3s;
+}
+
+/* hover line */
+
+.nav-links a::after{
+content:"";
+position:absolute;
+left:0;
+bottom:-6px;
+width:0%;
+height:3px;
+background:linear-gradient(90deg,#ff4d4d,#00f2ff);
+transition:0.4s;
+}
+
+.nav-links a:hover::after{
+width:100%;
+}
+
+.nav-links a:hover{
+color:#00f2ff;
+}
+
+/* toggle */
+
+.menu-toggle{
+display:none;
+flex-direction:column;
+cursor:pointer;
+margin-left:auto;
+}
+
+.menu-toggle span{
+height:3px;
+width:25px;
+background:white;
+margin:4px;
+}
+
+/* mobile */
+
+@media(max-width:768px){
+
+.nav-links{
+position:absolute;
+top:70px;
+right:-100%;
+flex-direction:column;
+background:black;
+width:220px;
+padding:20px;
+transition:0.4s;
+}
+
+.nav-links.active{
+right:0;
+}
+
+.menu-toggle{
+display:flex;
+}
+
+}
+
+/* Hero */
+
+.hero-section{
+padding:150px 0;
+background:linear-gradient(135deg,#1e293b,#0f172a);
+}
+
+.hero-title{
+font-size:60px;
+font-weight:bold;
+}
+
+.hero-title span{
+color:#00f2ff;
+}
+
+.hero-text{
+margin-top:20px;
+color:#cbd5e1;
+}
+
+
+.hero-img{
+width:90%;
+border-radius:20px;
+box-shadow:0 20px 40px rgba(0,0,0,0.5);
+}
+
+
+/* Buttons */
+
+.hero-btn{
+background:linear-gradient(90deg,#ff4d4d,#ff00ff);
+color:white;
+padding:12px 30px;
+margin-right:10px;
+border:none;
+border-radius:30px;
+transition:0.4s;
+}
+
+.hero-btn:hover{
+transform:scale(1.1);
+}
+
+.hero-btn-outline{
+border:2px solid #00f2ff;
+color:#00f2ff;
+padding:12px 30px;
+border-radius:30px;
+transition:0.4s;
+}
+
+.hero-btn-outline:hover{
+background:#00f2ff;
+color:black;
+}
+
+
+/* Features */
+
+.features{
+padding:100px 0;
+}
+
+.feature-box{
+padding:30px;
+border-radius:15px;
+background:#1e293b;
+transition:0.4s;
+}
+
+.feature-box:hover{
+transform:translateY(-10px);
+background:#334155;
+}
+
+
+/* Footer */
+
+.footer{
+padding:30px;
+background:#020617;
+}
